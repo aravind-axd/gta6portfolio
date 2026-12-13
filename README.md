@@ -1,32 +1,68 @@
-# React + TypeScript + Vite
+# Grand Theft Auto VI — Leonida Portfolio & Showcase
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive, AAA-inspired concept portfolio and showcase website for **Grand Theft Auto VI**, set across the neon-drenched streets of **Vice City** and the **State of Leonida**.
 
-Currently, two official plugins are available:
+> **Disclaimer:** This is a fan-made concept portfolio project built for design and frontend engineering demonstration purposes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Hero Showcase (`HeroSection`)** — Full-bleed Vice City sunset key art, cinematic typography, release highlights, and quick navigation CTAs.
+- **Interactive Navigation (`Navbar`)** — Sticky glassmorphic top bar with section links, a clickable **HEAT** wanted-level star cycler, and a **Pre-Order** modal trigger.
+- **Protagonist Dossiers (`ProtagonistsSection`)** — Interactive switcher between **Lucia Caminos** and **Jason Duval** featuring status badges, quotes, attribute bars, and tactical highlights.
+- **Leonida Territory Radar (`LeonidaMapSection`)** — Interactive 6-region map (`Vice City`, `Leonida Keys`, `Grassrivers`, `Port Gellhorn`, `Ambrosia`, `Mount Kalaga`) displaying coordinates, threat levels, climate conditions, heat index, and key landmarks.
+- **Arsenal & RAGE 9 Tech (`ShowcaseSection`)** — Filterable showcase across `Street Vehicles`, `Marine & Air`, and `RAGE 9 Engine` capabilities with technical spec readouts.
+- **Media Gallery & Lightbox (`GallerySection`)** — 4K-style capture cards with a click-to-inspect lightbox modal showing camera and location metadata.
+- **Editions & Priority Reservation (`EditionsSection`, `ReserveModal`)** — Comparison of `Standard Edition`, `Vice Deluxe Edition`, and `Leonida Collector’s Box` with an interactive platform reservation modal.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Tech Stack
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+- **Framework:** React 19 + TypeScript
+- **Build Tool:** Vite 8
+- **Linting:** Oxlint
+- **Styling:** Custom CSS with Vice sunset & neon-noir design tokens (`Bebas Neue`, `Plus Jakarta Sans`, `JetBrains Mono`)
+
+---
+
+## Project Structure
+
+```text
+src/
+├── assets/               # Custom Vice City & Leonida artwork
+├── components/
+│   ├── EditionsSection.tsx
+│   ├── Footer.tsx
+│   ├── GallerySection.tsx
+│   ├── HeroSection.tsx
+│   ├── LeonidaMapSection.tsx
+│   ├── Navbar.tsx
+│   ├── ProtagonistsSection.tsx
+│   ├── ReserveModal.tsx
+│   └── ShowcaseSection.tsx
+├── data/
+│   └── gtaData.ts        # Protagonist, district, vehicle/tech & edition data
+├── App.tsx
+├── App.css
+└── index.css
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+---
+
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+
+# Run linter
+npm run lint
+
+# Build for production
+npm run build
+```
